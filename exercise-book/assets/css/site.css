@@ -176,6 +176,7 @@ a.book:hover{transform:translate(-4px, -4px);box-shadow:3px 3px 0 #fff, 4px 4px 
 .reader-bar button{border:0;background:none;font:inherit;text-decoration:underline;cursor:pointer}
 .reader-bar strong{background:#fff;color:#17213f}
 img, .photo-slot{max-width:100%}
+.reader-bar .draft{margin-right:1rem}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0, 0, 0, 0)}
 @media print{.reader-bar, nav, form, .button, .next, .ask, .section--sky{display:none !important}
 body, main, section, header, footer, div, li, a, h1, h2, h3, p, table, th, td{background:none !important;color:#000 !important;box-shadow:none !important}

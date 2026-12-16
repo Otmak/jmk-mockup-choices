@@ -1,6 +1,6 @@
 /* Keeps the site on the device so it opens without internet. Written by build.py. */
-var CACHE = "jmkf-914a62d86c";
-var FILES = ["accountability/index.html", "assets/css/site.css?v=590fd238", "assets/img/seal.svg", "index.html", "legacy/index.html", "people/index.html", "programmes/disability-inclusion/index.html", "programmes/education-support/index.html", "programmes/food-security/index.html", "programmes/health-nutrition/index.html", "programmes/inclusive-schools/index.html", "programmes/index.html", "programmes/livelihoods/index.html", "support/index.html"];
+var CACHE = "jmkf-77c54f73ed";
+var FILES = ["accountability/index.html", "assets/css/site.css?v=ef76f8a4", "assets/img/seal.svg", "index.html", "legacy/index.html", "people/index.html", "programmes/disability-inclusion/index.html", "programmes/education-support/index.html", "programmes/food-security/index.html", "programmes/health-nutrition/index.html", "programmes/inclusive-schools/index.html", "programmes/index.html", "programmes/livelihoods/index.html", "support/index.html"];
 
 self.addEventListener("install", function (event) {
   event.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
@@ -13,7 +13,8 @@ self.addEventListener("activate", function (event) {
       if (name === CACHE || name.indexOf("jmkf-") !== 0) return null;
       /* Other versions of the site may share this address while they are being compared. */
       return caches.open(name).then(function (c) { return c.keys(); }).then(function (kept) {
-        return !kept.length || kept[0].url.indexOf(here) === 0 ? caches.delete(name) : null;
+        /* An empty one may belong to a version that is still saving, so leave it. */
+        return kept.length && kept[0].url.indexOf(here) === 0 ? caches.delete(name) : null;
       });
     }));
   }).then(function () { return self.clients.claim(); }));
