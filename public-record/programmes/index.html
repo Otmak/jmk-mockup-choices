@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programmes | JMKF</title>
+<meta name="description" content="Education came first. The other five deal with the things that push a child out of school: hunger, illness, exclusion and poverty at home."><meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/seal.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&amp;family=Libre+Franklin:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="../assets/css/site.css?v=2098a816">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#17213f">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="reader-bar"><span>Draft website, for review</span> <span>Version <a href="../../exercise-book/programmes/index.html" aria-label="This page in version A">A</a><strong aria-current="true">B</strong><a href="../../land/programmes/index.html" aria-label="This page in version C">C</a></span> <a href="../../index.html">Compare</a> <button type="button" id="text-size" hidden>Larger text</button></div>
+
+<header class="mast mast--small">
+  <a href="../index.html"><img src="../assets/img/seal.svg" alt="Home" width="112" height="112"></a>
+  <p class="mast__name">Jameson Mwenda Kalaluka Foundation</p>
+  <p class="mast__address">Meanwood Ndeke, Plot No. 155, off Airport Road, Lusaka, Zambia</p>
+</header>
+<nav aria-label="Main"><a href="../legacy/index.html">His legacy</a><a href="../programmes/index.html" aria-current="page">Programmes</a><a href="../accountability/index.html">Accountability</a><a href="../people/index.html">People</a><a href="../support/index.html">Support the work</a></nav>
+<main id="main"><header class="title-block"><h1>Programmes</h1><p>Education came first. The other five deal with the things that push a child out of school: hunger, illness, exclusion and poverty at home.</p></header><section class="part" id="schedule"><h2>Schedule of objectives</h2><table class="ledger"><thead><tr><th scope="col">Clause</th><th scope="col">Programme</th><th scope="col">Purpose</th><th scope="col">For whom</th></tr></thead><tbody><tr><td data-label="Clause">2.3 (1)</td><td data-label="Programme"><span class="entry"><a href="../programmes/education-support/index.html">Education support</a></span></td><td data-label="Purpose">School fees, learning materials and meals for children who would otherwise miss out, through the Jameson Mwenda Kalaluka Legacy Scheme.</td><td data-label="For whom">Orphaned, vulnerable and underprivileged children, including those from low-income households</td></tr><tr><td data-label="Clause">2.3 (2)</td><td data-label="Programme"><span class="entry"><a href="../programmes/inclusive-schools/index.html">Inclusive schools</a></span></td><td data-label="Purpose">Better learning environments, easier physical access, and the learning and assistive materials pupils need.</td><td data-label="For whom">Schools, teachers and education stakeholders</td></tr><tr><td data-label="Clause">2.3 (3)</td><td data-label="Programme"><span class="entry"><a href="../programmes/food-security/index.html">Food security</a></span></td><td data-label="Purpose">Climate-smart agriculture, water harvesting and better storage, so a household can get through a hard season.</td><td data-label="For whom">Smallholder farming households</td></tr><tr><td data-label="Clause">2.3 (4)</td><td data-label="Programme"><span class="entry"><a href="../programmes/health-nutrition/index.html">Health and nutrition</a></span></td><td data-label="Purpose">Community nutrition education and support for Home-Grown School Feeding Programmes.</td><td data-label="For whom">Children, pregnant and lactating women, and their caregivers</td></tr><tr><td data-label="Clause">2.3 (5)</td><td data-label="Programme"><span class="entry"><a href="../programmes/disability-inclusion/index.html">Disability inclusion</a></span></td><td data-label="Purpose">Accessible skills training, micro-grants and advocacy for equal opportunities.</td><td data-label="For whom">Persons with disabilities, with particular attention to women and youth</td></tr><tr><td data-label="Clause">2.3 (6)</td><td data-label="Programme"><span class="entry"><a href="../programmes/livelihoods/index.html">Livelihoods</a></span></td><td data-label="Purpose">Beekeeping, livestock, savings groups and the market links that turn them into income.</td><td data-label="For whom">Vulnerable households and community groups, with women and youth as priority participants</td></tr></tbody></table></section></main>
+<footer>
+  <div><h2>Office</h2><p>Meanwood Ndeke, Plot No. 155<br>off Airport Road<br>Lusaka, Zambia</p></div>
+  <div><h2>Contact</h2><p>Email <span class="tbc">To be confirmed</span></p><p>Phone <span class="tbc">To be confirmed</span></p></div>
+  <div><h2>Status</h2><p>Non-profit, non-governmental</p><p>Registration <span class="tbc">To be confirmed</span></p></div>
+</footer>
+<script>(function () {
+  var page = document.documentElement, button = document.getElementById("text-size"), saved;
+  function show(large) {
+    page.className = large ? "large-text" : "";
+    button.innerHTML = large ? "Normal text" : "Larger text";
+  }
+  try { saved = localStorage.getItem("text") === "large"; } catch (e) {}
+  button.removeAttribute("hidden");
+  show(saved);
+  button.onclick = function () {
+    saved = !saved;
+    show(saved);
+    try { localStorage.setItem("text", saved ? "large" : "normal"); } catch (e) {}
+  };
+  if ("serviceWorker" in navigator && /^http/.test(location.protocol)) navigator.serviceWorker.register("../sw.js").then(null, function () {});
+})();</script>
+</body>
+</html>

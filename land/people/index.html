@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People | JMKF</title>
+<meta name="description" content="The Secretariat runs the work day to day. The Board of Directors sets direction and holds it to account."><meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/seal.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;family=Figtree:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="../assets/css/site.css?v=e9dc6379">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#17213f">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="reader-bar"><span>Draft website, for review</span> <span>Version <a href="../../exercise-book/people/index.html" aria-label="This page in version A">A</a><a href="../../public-record/people/index.html" aria-label="This page in version B">B</a><strong aria-current="true">C</strong></span> <a href="../../index.html">Compare</a> <button type="button" id="text-size" hidden>Larger text</button></div>
+
+<div class="page">
+<header class="bar">
+  <a href="../index.html"><img src="../assets/img/seal.svg" alt="Jameson Mwenda Kalaluka Foundation, home" width="72" height="72"></a>
+  <nav aria-label="Main"><a href="../legacy/index.html">His legacy</a><a href="../programmes/index.html">Programmes</a><a href="../accountability/index.html">Accountability</a><a href="../people/index.html" aria-current="page">People</a><a href="../support/index.html">Support the work</a></nav>
+</header>
+<main id="main">
+<section class="hero hero--field">
+  <div class="hero__text"><h1>People</h1><p>The Secretariat runs the work day to day. The Board of Directors sets direction and holds it to account.</p></div>
+  
+</section>
+<section class="block "><h2>Secretariat</h2><dl class="rows"><div><dt>Executive Director</dt><dd>Name not shown in this draft</dd></div><div><dt>Technical Advisor</dt><dd>Name not shown in this draft</dd></div><div><dt>Programme Manager</dt><dd>Name not shown in this draft</dd></div><div><dt>Accountant</dt><dd>Name not shown in this draft</dd></div><div><dt>Administrative Officer</dt><dd>Name not shown in this draft</dd></div></dl></section>
+<section class="block block--leaf"><h2>Board of Directors</h2><p class="large">The constitution provides for five to nine members.</p><dl class="rows"><div><dt><span class="tbc">To be confirmed</span></dt><dd>Board Chairperson</dd></div><div><dt><span class="tbc">To be confirmed</span></dt><dd>Board Member</dd></div><div><dt><span class="tbc">To be confirmed</span></dt><dd>Board Member</dd></div><div><dt><span class="tbc">To be confirmed</span></dt><dd>Board Member</dd></div><div><dt><span class="tbc">To be confirmed</span></dt><dd>Board Secretary</dd></div></dl></section></main>
+</div>
+<footer>
+  <p class="footer__name">Jameson Mwenda Kalaluka Foundation</p>
+  <p>Meanwood Ndeke, Plot No. 155<br>off Airport Road<br>Lusaka, Zambia</p>
+  <p>Email <span class="tbc">To be confirmed</span><br>Phone <span class="tbc">To be confirmed</span><br>Registration <span class="tbc">To be confirmed</span></p>
+</footer>
+<script>(function () {
+  var page = document.documentElement, button = document.getElementById("text-size"), saved;
+  function show(large) {
+    page.className = large ? "large-text" : "";
+    button.innerHTML = large ? "Normal text" : "Larger text";
+  }
+  try { saved = localStorage.getItem("text") === "large"; } catch (e) {}
+  button.removeAttribute("hidden");
+  show(saved);
+  button.onclick = function () {
+    saved = !saved;
+    show(saved);
+    try { localStorage.setItem("text", saved ? "large" : "normal"); } catch (e) {}
+  };
+  if ("serviceWorker" in navigator && /^http/.test(location.protocol)) navigator.serviceWorker.register("../sw.js").then(null, function () {});
+})();</script>
+</body>
+</html>

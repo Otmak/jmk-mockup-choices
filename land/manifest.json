@@ -1,0 +1,15 @@
+{
+  "name": "Jameson Mwenda Kalaluka Foundation",
+  "short_name": "JMKF",
+  "start_url": "index.html",
+  "display": "minimal-ui",
+  "background_color": "#ffffff",
+  "theme_color": "#17213f",
+  "icons": [
+    {
+      "src": "assets/img/seal.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

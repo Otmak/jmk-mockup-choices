@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accountability | JMKF</title>
+<meta name="description" content="The Foundation began with one family, and it exists for the public. These rules are written into its constitution."><meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/seal.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;family=Figtree:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="../assets/css/site.css?v=e9dc6379">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#17213f">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="reader-bar"><span>Draft website, for review</span> <span>Version <a href="../../exercise-book/accountability/index.html" aria-label="This page in version A">A</a><a href="../../public-record/accountability/index.html" aria-label="This page in version B">B</a><strong aria-current="true">C</strong></span> <a href="../../index.html">Compare</a> <button type="button" id="text-size" hidden>Larger text</button></div>
+
+<div class="page">
+<header class="bar">
+  <a href="../index.html"><img src="../assets/img/seal.svg" alt="Jameson Mwenda Kalaluka Foundation, home" width="72" height="72"></a>
+  <nav aria-label="Main"><a href="../legacy/index.html">His legacy</a><a href="../programmes/index.html">Programmes</a><a href="../accountability/index.html" aria-current="page">Accountability</a><a href="../people/index.html">People</a><a href="../support/index.html">Support the work</a></nav>
+</header>
+<main id="main">
+<section class="hero hero--field">
+  <div class="hero__text"><h1>Accountability</h1><p>The Foundation began with one family, and it exists for the public. These rules are written into its constitution.</p></div>
+  
+</section>
+<section class="block"><h2>The rules we work by</h2><ul class="rules"><li><h3>No private profit</h3><p>Income and assets go only to the Foundation&#x27;s objectives. No dividends, bonuses or profit sharing for members, directors or family.</p><p class="clause">Constitution 3.1</p></li><li><h3>Two signatures, every time</h3><p>Every withdrawal or transfer needs at least two authorised signatories, from accounts held in the Foundation&#x27;s own name.</p><p class="clause">Constitution 7.4</p></li><li><h3>Audited every year</h3><p>An independent, qualified auditor examines the accounts annually.</p><p class="clause">Constitution 7.5</p></li><li><h3>No party politics</h3><p>The Foundation does not support or campaign for any political party or candidate.</p><p class="clause">Constitution 3.4</p></li><li><h3>Interests declared</h3><p>Anyone with a personal, family or financial interest in a decision must disclose it and step out.</p><p class="clause">Constitution 8.1–8.2</p></li><li><h3>Children protected</h3><p>Safeguarding and beneficiary protection policies apply across every programme.</p><p class="clause">Constitution 8.3–8.4</p></li></ul></section>
+
+<section class="block block--leaf"><h2>The year in four dates</h2><dl class="rows"><div><dt>1 January</dt><dd>Financial year opens</dd></div><div><dt>31 December</dt><dd>Financial year closes</dd></div><div><dt>21 clear days before the AGM</dt><dd>Members receive written notice, venue and agenda</dd></div><div><dt>By 30 April</dt><dd>AGM receives the annual report and audited financial statements</dd></div></dl></section>
+
+<section class="block " id="documents"><h2>Documents</h2><dl class="rows"><div><dt>Child safeguarding policy</dt><dd><span class="tbc">To be supplied</span></dd></div><div><dt>Annual report and audited accounts</dt><dd><span class="tbc">Published after each AGM</span></dd></div></dl></section></main>
+</div>
+<footer>
+  <p class="footer__name">Jameson Mwenda Kalaluka Foundation</p>
+  <p>Meanwood Ndeke, Plot No. 155<br>off Airport Road<br>Lusaka, Zambia</p>
+  <p>Email <span class="tbc">To be confirmed</span><br>Phone <span class="tbc">To be confirmed</span><br>Registration <span class="tbc">To be confirmed</span></p>
+</footer>
+<script>(function () {
+  var page = document.documentElement, button = document.getElementById("text-size"), saved;
+  function show(large) {
+    page.className = large ? "large-text" : "";
+    button.innerHTML = large ? "Normal text" : "Larger text";
+  }
+  try { saved = localStorage.getItem("text") === "large"; } catch (e) {}
+  button.removeAttribute("hidden");
+  show(saved);
+  button.onclick = function () {
+    saved = !saved;
+    show(saved);
+    try { localStorage.setItem("text", saved ? "large" : "normal"); } catch (e) {}
+  };
+  if ("serviceWorker" in navigator && /^http/.test(location.protocol)) navigator.serviceWorker.register("../sw.js").then(null, function () {});
+})();</script>
+</body>
+</html>

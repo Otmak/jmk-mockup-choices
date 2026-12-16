@@ -1,0 +1,22 @@
+h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.25rem); line-height: 1.15; letter-spacing: -0.02em; max-width: 18em; }
+h1 + .intro { margin-top: 1rem; }
+main > header.section { padding-bottom: 2.5rem; }
+.directions { display: grid; gap: 3rem 2.5rem; padding-bottom: var(--section); }
+@media (min-width: 60rem) { .directions { grid-template-columns: repeat(3, 1fr); } }
+.directions h2 { font-size: var(--head-s); margin-top: 1.25rem; }
+.directions h2 a { text-decoration: none; }
+.directions h2 a:hover { text-decoration: underline; }
+.directions h2 + .state { margin: 0 0 0.75rem; color: var(--ink-soft); }
+.directions dl { margin: 1.25rem 0 0; }
+.directions dt { font-weight: 600; border-top: 1px solid var(--rule-line); padding-top: 0.6rem; }
+.directions dd { margin: 0 0 0.6rem; }
+.preview { display: block; position: relative; overflow: hidden; aspect-ratio: 4 / 3; border: 1px solid #b9cfe2; container-type: inline-size; }
+.preview:hover { border-color: var(--navy); }
+/* A 1280px-wide live page, scaled to the card. Cards are about 360px on desktop. */
+.preview iframe { position: absolute; inset: 0 auto auto 0; width: 1280px; height: 960px; border: 0; pointer-events: none; transform-origin: 0 0; transform: scale(var(--zoom, 0.275)); }
+@media (max-width: 59.99rem) { .preview { max-width: 352px; } }
+.preview > a { position: absolute; inset: 0; }
+.jump { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 1rem; }
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 60rem) { .directions > li { display: grid; grid-template-rows: subgrid; grid-row: span 6; gap: 0; } }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People | JMKF</title>
+<meta name="description" content="The Secretariat runs the work day to day. The Board of Directors sets direction and holds it to account."><meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/seal.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&amp;family=Libre+Franklin:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="../assets/css/site.css?v=2098a816">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#17213f">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="reader-bar"><span>Draft website, for review</span> <span>Version <a href="../../exercise-book/people/index.html" aria-label="This page in version A">A</a><strong aria-current="true">B</strong><a href="../../land/people/index.html" aria-label="This page in version C">C</a></span> <a href="../../index.html">Compare</a> <button type="button" id="text-size" hidden>Larger text</button></div>
+
+<header class="mast mast--small">
+  <a href="../index.html"><img src="../assets/img/seal.svg" alt="Home" width="112" height="112"></a>
+  <p class="mast__name">Jameson Mwenda Kalaluka Foundation</p>
+  <p class="mast__address">Meanwood Ndeke, Plot No. 155, off Airport Road, Lusaka, Zambia</p>
+</header>
+<nav aria-label="Main"><a href="../legacy/index.html">His legacy</a><a href="../programmes/index.html">Programmes</a><a href="../accountability/index.html">Accountability</a><a href="../people/index.html" aria-current="page">People</a><a href="../support/index.html">Support the work</a></nav>
+<main id="main"><header class="title-block"><h1>People</h1><p>The Secretariat runs the work day to day. The Board of Directors sets direction and holds it to account.</p></header><section class="part" id="secretariat"><h2>Secretariat</h2><table class="ledger"><thead><tr><th scope="col">Office</th><th scope="col">Holder</th></tr></thead><tbody><tr><td data-label="Office">Executive Director</td><td data-label="Holder"><span class="entry">Name not shown in this draft</span></td></tr><tr><td data-label="Office">Technical Advisor</td><td data-label="Holder"><span class="entry">Name not shown in this draft</span></td></tr><tr><td data-label="Office">Programme Manager</td><td data-label="Holder"><span class="entry">Name not shown in this draft</span></td></tr><tr><td data-label="Office">Accountant</td><td data-label="Holder"><span class="entry">Name not shown in this draft</span></td></tr><tr><td data-label="Office">Administrative Officer</td><td data-label="Holder"><span class="entry">Name not shown in this draft</span></td></tr></tbody></table></section><section class="part" id="board"><h2>Board of Directors</h2><p class="note">The constitution provides for five to nine members.</p><table class="ledger ledger--half"><thead><tr><th scope="col">Office</th><th scope="col">Holder</th></tr></thead><tbody><tr><td data-label="Office">Board Chairperson</td><td data-label="Holder"><span class="tbc">To be confirmed</span></td></tr><tr><td data-label="Office">Board Member</td><td data-label="Holder"><span class="tbc">To be confirmed</span></td></tr><tr><td data-label="Office">Board Member</td><td data-label="Holder"><span class="tbc">To be confirmed</span></td></tr><tr><td data-label="Office">Board Member</td><td data-label="Holder"><span class="tbc">To be confirmed</span></td></tr><tr><td data-label="Office">Board Secretary</td><td data-label="Holder"><span class="tbc">To be confirmed</span></td></tr></tbody></table></section></main>
+<footer>
+  <div><h2>Office</h2><p>Meanwood Ndeke, Plot No. 155<br>off Airport Road<br>Lusaka, Zambia</p></div>
+  <div><h2>Contact</h2><p>Email <span class="tbc">To be confirmed</span></p><p>Phone <span class="tbc">To be confirmed</span></p></div>
+  <div><h2>Status</h2><p>Non-profit, non-governmental</p><p>Registration <span class="tbc">To be confirmed</span></p></div>
+</footer>
+<script>(function () {
+  var page = document.documentElement, button = document.getElementById("text-size"), saved;
+  function show(large) {
+    page.className = large ? "large-text" : "";
+    button.innerHTML = large ? "Normal text" : "Larger text";
+  }
+  try { saved = localStorage.getItem("text") === "large"; } catch (e) {}
+  button.removeAttribute("hidden");
+  show(saved);
+  button.onclick = function () {
+    saved = !saved;
+    show(saved);
+    try { localStorage.setItem("text", saved ? "large" : "normal"); } catch (e) {}
+  };
+  if ("serviceWorker" in navigator && /^http/.test(location.protocol)) navigator.serviceWorker.register("../sw.js").then(null, function () {});
+})();</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-104 -104 208 208" role="img" aria-label="Jameson Mwenda Kalaluka Foundation seal">
+  <defs>
+    <path id="t" d="M-78.5 14A79.7 79.7 0 1 1 78.5 14"/>
+    <path id="b" d="M-87 0A87 87 0 0 0 87 0"/>
+    <clipPath id="c"><circle r="70"/></clipPath>
+  </defs>
+  <circle r="100" fill="#fff" stroke="#1a3882" stroke-width="2.6"/>
+  <circle r="70" fill="none" stroke="#1a3882"/>
+  <rect x="-72" y="-27" width="144" height="54" fill="#1a3882" clip-path="url(#c)"/>
+  <g font-family="'Myriad Pro','Source Sans 3','Gill Sans','Segoe UI',Calibri,sans-serif" fill="#1a3882" text-anchor="middle">
+    <text y="17.5" font-size="50" fill="#fff" textLength="124" lengthAdjust="spacingAndGlyphs">JMKF</text>
+    <text font-size="12.6"><textPath href="#t" startOffset="50%" textLength="236">JAMESON MWENDA KALALUKA FOUNDATION</textPath></text>
+    <text font-size="9.4"><textPath href="#b" startOffset="50%" textLength="186">ESTABLISHED IN 2026 FOR COMMUNITY SERVICE</textPath></text>
+  </g>
+  <circle cx="-83" cy="14" r="3.2" fill="#1a3882"/><circle cx="83" cy="14" r="3.2" fill="#1a3882"/>
+</svg>
